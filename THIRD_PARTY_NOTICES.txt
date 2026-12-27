@@ -1,0 +1,59 @@
+RRZ Archiver — Third-Party Software Notices and Licenses
+===============================================================================
+
+RRZ Archiver itself is dual-licensed under MIT OR Apache-2.0.
+This distribution bundles or statically links the following third-party
+components, each governed by its respective license terms.
+
+-------------------------------------------------------------------------------
+1. UnRAR (RARLAB — Alexander Roshal)
+-------------------------------------------------------------------------------
+Used strictly in READ-ONLY / DECOMPRESSION mode (via the Rust `unrar` /
+`unrar_sys` crate) to view and extract `.rar` archives. RRZ Archiver does NOT
+implement or include a RAR compression algorithm, in full compliance with the
+UnRAR license restriction.
+
+UnRAR License Summary:
+- The source code of UnRAR utility is freeware and may be used to handle RAR
+  archives without charge, subject to the following restrictions:
+  1. The UnRAR sources may be used in any software to handle RAR archives
+     without limitations free of charge, EXCEPT that the UnRAR sources MUST
+     NOT be used to re-create the RAR compression algorithm, which is
+     proprietary.
+  2. Distribution of modified UnRAR sources in separate form or as a part of
+     other software is permitted, provided that it is clearly stated in the
+     documentation and source comments that the code may not be used to
+     develop a RAR (WinRAR) compatible archiver.
+Full license text: https://www.rarlab.com/rar_add.htm (UnRAR source package).
+
+-------------------------------------------------------------------------------
+2. Core Rust Crates & Compression / Cryptography Libraries (MIT / Apache-2.0 / BSD)
+-------------------------------------------------------------------------------
+- blake3 (CC0-1.0 OR Apache-2.0 OR Apache-2.0 WITH LLVM-exception)
+- ed25519-dalek, curve25519-dalek (BSD-3-Clause)
+- argon2, chacha20poly1305, aes-gcm, zeroize, subtle (MIT OR Apache-2.0)
+- zstd / zstd-sys (BSD-3-Clause / MIT) — Facebook / Meta Zstandard
+- lz4_flex (MIT)
+- lzma-rust2, sevenz-rust2 (Apache-2.0)
+- flate2, zlib-rs, bzip2, xz2, tar, zip, iso9660 (MIT / Apache-2.0 / Public Domain)
+- fastcdc (Apache-2.0), reed-solomon-erasure (MIT)
+- rayon, memmap2, walkdir, clap, serde, serde_json, thiserror, anyhow, chrono,
+  tempfile, windows, windows-core (MIT OR Apache-2.0)
+
+-------------------------------------------------------------------------------
+3. Desktop UI & Runtime Dependencies
+-------------------------------------------------------------------------------
+- Tauri 2 (MIT OR Apache-2.0) — https://tauri.app
+- React 19, Vite, @tanstack/react-virtual (MIT)
+- Microsoft Edge WebView2 Runtime (redistributed separately by Microsoft under
+  Microsoft Software License Terms if installed on Windows 10).
+
+-------------------------------------------------------------------------------
+4. Honest Local DRM Notice
+-------------------------------------------------------------------------------
+RRZ Archiver strictly enforces the `.rrz` Policy Matrix (password >= 8 chars,
+encrypted headers, read-only preview, execute-inside controls, export/clipboard
+restrictions, UTC expiry, and Ed25519 immutable authorship) across all RRZ
+components (GUI, CLI, VFS, SFX, and 7-Zip plugin). On an untrusted machine
+where a user possesses the password and OS administrator privileges, no local
+software can technically prevent OS-level RAM inspection or screen capture.

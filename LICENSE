@@ -1,0 +1,33 @@
+PROPRIETARY SOFTWARE LICENSE - ALL RIGHTS RESERVED
+
+Copyright (c) 2026 NightCross (NAXprograms)
+https://github.com/NAXprograms
+https://vk.ru/nightsights
+
+1. GRANT OF LICENSE
+   NAXprograms / NightCross grants you a non-exclusive, non-transferable,
+   royalty-free license to download, install, and use the unmodified official
+   binary distribution of RRZ Archiver ("the Software") on Windows 10/11
+   computers for personal or business file archiving purposes.
+
+2. RESTRICTIONS
+   Unless explicitly authorized in writing by NightCross (NAXprograms), you may NOT:
+   - Copy, modify, adapt, translate, or create derivative works of the Software;
+   - Rebrand, repackage, or distribute modified copies of the Software under
+     another name or publisher;
+   - Reverse-engineer, decompile, disassemble, or bypass the integrity checks,
+     digital signatures, or policy protections of the Software;
+   - Sell, rent, lease, or sublicense the Software.
+
+3. OFFICIAL DISTRIBUTION
+   Official unmodified releases of RRZ Archiver are published exclusively via
+   https://github.com/NAXprograms/RRZ-Archiver/releases.
+
+4. DISCLAIMER OF WARRANTY
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED. IN NO EVENT SHALL THE AUTHOR OR NAXPROGRAMS BE LIABLE FOR ANY CLAIM,
+   DAMAGES, OR OTHER LIABILITY ARISING FROM THE USE OF THE SOFTWARE.
+
+5. THIRD-PARTY COMPONENTS
+   See THIRD_PARTY_NOTICES.txt for license notices of third-party open-source
+   libraries and the RARLAB UnRAR read-only decompression library used by the Software.
